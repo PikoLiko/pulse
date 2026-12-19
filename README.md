@@ -47,7 +47,7 @@
 
 **download**
 ```bash
-curl -L -o pulse.py [https://raw.githubusercontent.com/PikoLiko/pulse-music/main/pulse.py](https://raw.githubusercontent.com/PikoLiko/pulse-music/main/pulse.py)
+curl -L -o pulse.py https://raw.githubusercontent.com/PikoLiko/pulse-music/main/pulse.py
 ```
 
 **run**
